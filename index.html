@@ -135,8 +135,8 @@ body.light-theme{background:radial-gradient(ellipse at 15% 0%,#dce7ff 0,transpar
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2">
 // ===== VEYLO-KONTO (Supabase Auth + private cloud profile) =====
 // Diese beiden Werte nach dem Anlegen deines Supabase-Projekts eintragen.
-const VEYLO_SUPABASE_URL = 'HIER_DEINE_SUPABASE_PROJECT_URL_EINTRAGEN';
-const VEYLO_SUPABASE_ANON_KEY = 'HIER_DEINEN_SUPABASE_ANON_KEY_EINTRAGEN';
+const VEYLO_SUPABASE_URL = 'https://xfrywplicgdmimyvaruq.supabase.co';
+const VEYLO_SUPABASE_ANON_KEY = 'sb_publishable_U3oW_SSUZsf9dkrWn9Y3nw_5eTh6DCp';
 let veyloSupabase = null, veyloUser = null, authMode = 'login', syncTimer = null;
 const authPanel = $('#auth-panel');
 function authConfigured(){return VEYLO_SUPABASE_URL.startsWith('https://') && !VEYLO_SUPABASE_URL.includes('HIER_') && VEYLO_SUPABASE_ANON_KEY.length>30 && !VEYLO_SUPABASE_ANON_KEY.includes('HIER_')}
